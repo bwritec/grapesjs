@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+
+    <!--
+      - Charset.
+     -->
+    <meta charset="UTF-8">
+
+    <!--
+      - Viewport.
+     -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!--
+      - Título.
+     -->
+    <title>GrapesJS</title>
+
+    <!--
+      - CSS do Bootstrap
+     -->
+    <link rel="stylesheet" href="/dist/css/bootstrap-5.3.3.min.css">
+
+    <!--
+      - CSS do GrapesJS
+     -->
+    <link rel="stylesheet" href="/dist/css/grapesjs-0.23.9.min.css">
+
+    <!--
+      - Favicon.
+     -->
+    <link rel="icon" type="image/png" href="/dist/favicon/favicon.png">
+
+    <!--
+      - Estilos.
+     -->
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html, body {
+            height: 100%;
+        }
+
+        #gjs {
+            height: 100vh;
+        }
+    </style>
+</head>
+<body>
+
+    <div id="gjs">
+    </div>
+
+    <!-- JavaScript do GrapesJS -->
+    <script src="/dist/js/grapesjs-0.23.9.min.js"></script>
+
+    <!--
+      - Scripts.
+     -->
+    <script>
+        const editor = grapesjs.init({
+            container: '#gjs',
+            height: '100vh',
+            width: '100%',
+            storageManager: false,
+
+            canvas: {
+                styles: [
+                    'http://grapesjs.com.br/dist/css/bootstrap-5.3.3.min.css'
+                ],
+
+                scripts: [
+                    'http://grapesjs.com.br/dist/css/bootstrap.bundle-5.3.3.min.js'
+                ]
+            }
+        });
+
+        const blocks = editor.BlockManager;
+
+        /**
+         * Componentes do bootstrap abaixo.
+         */
+
+        /**
+         * Container.
+         */
+        blocks.add('container', {
+            label: 'Container',
+            category: 'Container',
+            content: `
+                <div class="container">
+                    <p>Container</p>
+                </div>
+            `
+        });
+
+        blocks.add('container-fluid', {
+            label: 'Container Fluid',
+            category: 'Container',
+            content: `
+                <div class="container-fluid">
+                    <p>Container Fluid</p>
+                </div>
+            `
+        });
+
+        blocks.add('container-sm', {
+            label: 'Container SM',
+            category: 'Container Responsive',
+            content: `
+                <div class="container-sm">
+                    <p>Container SM</p>
+                </div>
+            `
+        });
+
+        blocks.add('container-md', {
+            label: 'Container MD',
+            category: 'Container Responsive',
+            content: `
+                <div class="container-md">
+                    <p>Container MD</p>
+                </div>
+            `
+        });
+
+        blocks.add('container-lg', {
+            label: 'Container LG',
+            category: 'Container Responsive',
+            content: `
+                <div class="container-lg">
+                    <p>Container LG</p>
+                </div>
+            `
+        });
+
+        blocks.add('container-xl', {
+            label: 'Container XL',
+            category: 'Container Responsive',
+            content: `
+                <div class="container-xl">
+                    <p>Container XL</p>
+                </div>
+            `
+        });
+
+        blocks.add('container-xxl', {
+            label: 'Container XXL',
+            category: 'Container Responsive',
+            content: `
+                <div class="container-xxl">
+                    <p>Container XXL</p>
+                </div>
+            `
+        });
+
+        blocks.add('row', {
+            label: 'Row',
+            category: 'Row',
+            content: `
+                <div class="row">
+                    <p>Row</p>
+                </div>
+            `
+        });
+
+
+        // Abrir categoria
+        editor.BlockManager
+            .getCategories()
+            .get('Container')
+            .set('open', true);
+
+        // Abrir categoria
+        editor.BlockManager
+            .getCategories()
+            .get('Container Responsive')
+            .set('open', false);
+
+        // Recolher categoria
+        editor.BlockManager
+            .getCategories()
+            .get('Row')
+            .set('open', false);
+
+    </script>
+
+</body>
+</html>

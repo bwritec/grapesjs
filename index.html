@@ -459,6 +459,113 @@
         });
 
         /**
+         * ============================================
+         * Headings
+         * ============================================
+         */
+        blocks.add('h1', {
+            label: 'H1',
+            category: 'Headings',
+            content: `
+                <h1>
+                    Heading
+                </h1>
+            `,
+
+            media: `
+                <img
+                    src="http://grapesjs.com.br/dist/icons/heading.png"
+                    style="width:100%; height:100%; object-fit:cover;"
+                >
+            `,
+        });
+
+        blocks.add('h2', {
+            label: 'H2',
+            category: 'Headings',
+            content: `
+                <h2>
+                    Heading
+                </h2>
+            `,
+
+            media: `
+                <img
+                    src="http://grapesjs.com.br/dist/icons/heading.png"
+                    style="width:100%; height:100%; object-fit:cover;"
+                >
+            `,
+        });
+
+        blocks.add('h3', {
+            label: 'H3',
+            category: 'Headings',
+            content: `
+                <h3>
+                    Heading
+                </h3>
+            `,
+
+            media: `
+                <img
+                    src="http://grapesjs.com.br/dist/icons/heading.png"
+                    style="width:100%; height:100%; object-fit:cover;"
+                >
+            `,
+        });
+
+        blocks.add('h4', {
+            label: 'H4',
+            category: 'Headings',
+            content: `
+                <h4>
+                    Heading
+                </h4>
+            `,
+
+            media: `
+                <img
+                    src="http://grapesjs.com.br/dist/icons/heading.png"
+                    style="width:100%; height:100%; object-fit:cover;"
+                >
+            `,
+        });
+
+        blocks.add('h5', {
+            label: 'H5',
+            category: 'Headings',
+            content: `
+                <h5>
+                    Heading
+                </h5>
+            `,
+
+            media: `
+                <img
+                    src="http://grapesjs.com.br/dist/icons/heading.png"
+                    style="width:100%; height:100%; object-fit:cover;"
+                >
+            `,
+        });
+
+        blocks.add('h6', {
+            label: 'H6',
+            category: 'Headings',
+            content: `
+                <h6>
+                    Heading
+                </h6>
+            `,
+
+            media: `
+                <img
+                    src="http://grapesjs.com.br/dist/icons/heading.png"
+                    style="width:100%; height:100%; object-fit:cover;"
+                >
+            `,
+        });
+
+        /**
          * Abrir e fechar categorias por padrão.
          */
         editor.BlockManager
@@ -479,6 +586,11 @@
         editor.BlockManager
             .getCategories()
             .get('Collumn')
+            .set('open', false);
+
+        editor.BlockManager
+            .getCategories()
+            .get('Headings')
             .set('open', false);
 
     </script>

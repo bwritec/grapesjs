@@ -20,12 +20,12 @@
     <!--
       - CSS do Bootstrap
      -->
-    <link rel="stylesheet" href="/dist/css/bootstrap-5.3.3.min.css">
+    <link rel="stylesheet" href="/libs/bootstrap-5.3.3/css/bootstrap.css">
 
     <!--
       - CSS do GrapesJS
      -->
-    <link rel="stylesheet" href="/dist/css/grapesjs-0.23.9.min.css">
+    <link rel="stylesheet" href="/libs/grapesjs-0.23.9/css/grapes.css">
 
     <!--
       - Favicon.
@@ -56,8 +56,15 @@
     <div id="gjs">
     </div>
 
-    <!-- JavaScript do GrapesJS -->
-    <script src="/dist/js/grapesjs-0.23.9.min.js"></script>
+    <!--
+      - Javascript do Bootstrap
+     -->
+    <script type="text/javascript" src="/libs/bootstrap-5.3.3/js/bootstrap.bundle.js"></script>
+
+    <!--
+      - JavaScript do GrapesJS
+     -->
+    <script type="text/javascript" src="/libs/grapesjs-0.23.9/grapes.js"></script>
 
     <!--
       - Scripts.
@@ -71,11 +78,11 @@
 
             canvas: {
                 styles: [
-                    'http://grapesjs.com.br/dist/css/bootstrap-5.3.3.min.css'
+                    '/libs/bootstrap-5.3.3/css/bootstrap.css'
                 ],
 
                 scripts: [
-                    'http://grapesjs.com.br/dist/css/bootstrap.bundle-5.3.3.min.js'
+                    '/libs/bootstrap-5.3.3/js/bootstrap.bundle.js'
                 ]
             }
         });
